@@ -1313,9 +1313,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/mdx@npm:16.4.6":
-  version: 16.4.6
-  resolution: "@next/mdx@npm:16.4.6"
+"@next/mdx@npm:16.5.0":
+  version: 16.5.0
+  resolution: "@next/mdx@npm:16.5.0"
   dependencies:
     source-map: "npm:^0.7.0"
   peerDependencies:
@@ -1326,7 +1326,7 @@ __metadata:
       optional: true
     "@mdx-js/react":
       optional: true
-  checksum: 10c0/d06ce8089e5bcd92eb660787d173315e0206f828d4e683bf042ce8fff97d15f1a681f4b25b1073a7cf0708815c53637621b844cd31eb5d894701e3fb6abb09b3
+  checksum: 10c0/904f397715b98f581915393ee82f00abb5f71c60960b096dd4141a1d6a99b9c7993929773da800b43371b9c1d948848c052715c4efa6d232c90779b318201c9f
   languageName: node
   linkType: hard
 
@@ -7760,7 +7760,7 @@ __metadata:
     "@mdx-js/loader": "npm:3.1.1"
     "@mdx-js/react": "npm:3.1.1"
     "@next/eslint-plugin-next": "npm:^16.0.0"
-    "@next/mdx": "npm:16.4.6"
+    "@next/mdx": "npm:16.5.0"
     "@octokit/rest": "npm:22.0.1"
     "@octokit/types": "npm:18.0.0"
     "@types/node": "npm:26.6.11"
