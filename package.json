@@ -30,8 +30,8 @@
   "dependencies": {
     "@chakra-ui/react": "3.38.0",
     "@emotion/react": "11.14.0",
-    "@mdx-js/loader": "3.1.1",
-    "@mdx-js/react": "3.1.1",
+    "@mdx-js/loader": "3.2.0",
+    "@mdx-js/react": "3.2.0",
     "@next/mdx": "16.5.3",
     "@octokit/rest": "22.0.1",
     "hitchcock": "0.5.0",
