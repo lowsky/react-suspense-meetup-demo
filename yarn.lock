@@ -1238,18 +1238,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mdx-js/loader@npm:3.1.1":
-  version: 3.1.1
-  resolution: "@mdx-js/loader@npm:3.1.1"
+"@mdx-js/loader@npm:3.2.0":
+  version: 3.2.0
+  resolution: "@mdx-js/loader@npm:3.2.0"
   dependencies:
     "@mdx-js/mdx": "npm:^3.0.0"
-    source-map: "npm:^0.7.0"
+    source-map: "npm:^0.8.0"
+    vfile: "npm:^6.0.0"
   peerDependencies:
     webpack: ">=5"
   peerDependenciesMeta:
     webpack:
       optional: true
-  checksum: 10c0/b277b0be53646e2cb047c5ee013631d6624c7924416c0ced203000eaf82401211c453250b716aca229401b34cb7a314b0f5c8b277a3230fbda4ddb568989e41e
+  checksum: 10c0/f1bb75d8b57c376b7246499dc3699a88ff60e81375d3edbff5260408b5a1e5add24d03867fdb07422ac78a7d98be1bdadf0f6b13d379b4fbbd80b293fe5ba27a
   languageName: node
   linkType: hard
 
@@ -1284,15 +1285,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mdx-js/react@npm:3.1.1":
-  version: 3.1.1
-  resolution: "@mdx-js/react@npm:3.1.1"
+"@mdx-js/react@npm:3.2.0":
+  version: 3.2.0
+  resolution: "@mdx-js/react@npm:3.2.0"
   dependencies:
     "@types/mdx": "npm:^2.0.0"
   peerDependencies:
     "@types/react": ">=16"
     react: ">=16"
-  checksum: 10c0/34ca98bc2a0f969894ea144dc5c8a5294690505458cd24965cd9be854d779c193ad9192bf9143c4c18438fafd1902e100d99067e045c69319288562d497558c6
+  checksum: 10c0/96b257444a58e8709be176a79d9bddd7a2057c52956ea17a7373ff9ef01ecc85f9b2489b3d6a3d2caef290417d8c66da6c89102f0590ffd9d038f1ed67ca46ff
   languageName: node
   linkType: hard
 
@@ -7872,8 +7873,8 @@ __metadata:
     "@fortawesome/free-brands-svg-icons": "npm:7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:7.3.1"
     "@fortawesome/react-fontawesome": "npm:3.5.0"
-    "@mdx-js/loader": "npm:3.1.1"
-    "@mdx-js/react": "npm:3.1.1"
+    "@mdx-js/loader": "npm:3.2.0"
+    "@mdx-js/react": "npm:3.2.0"
     "@next/eslint-plugin-next": "npm:^16.0.0"
     "@next/mdx": "npm:16.5.3"
     "@octokit/rest": "npm:22.0.1"
@@ -8515,6 +8516,13 @@ __metadata:
   version: 0.7.3
   resolution: "source-map@npm:0.7.3"
   checksum: 10c0/7d2ddb51f3d2451847692a9ac7808da2b2b3bf7aef92ece33128919040a7e74d9a5edfde7a781f035c974deff876afaf83f2e30484faffffb86484e7408f5d7c
+  languageName: node
+  linkType: hard
+
+"source-map@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "source-map@npm:0.8.0"
+  checksum: 10c0/fd2a5b81a1bf40f6155592f19c44abb46fc75b0f0f9473dd40c665b6f3866516a26218dad3d76b58b8b3e44560f3ab2191a837e1ce6631987e51a2db2e1cac56
   languageName: node
   linkType: hard
 
